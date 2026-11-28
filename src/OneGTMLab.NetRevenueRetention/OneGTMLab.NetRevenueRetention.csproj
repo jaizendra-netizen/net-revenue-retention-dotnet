@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>nrr</ToolCommandName>
+    <PackageId>OneGTMLab.NetRevenueRetention</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>OneGTMLab</Authors>
+    <Company>OneGTMLab</Company>
+    <Description>Net revenue retention and gross revenue retention from a CSV of customer MRR at the start and end of a period, with expansion, contraction and churn split out. .NET library and the nrr command. Offline, no dependencies.</Description>
+    <PackageTags>nrr;retention;saas;mrr;b2b;gtm;onegtmlab</PackageTags>
+    <PackageProjectUrl>https://www.onegtmlab.dev/glossary/net-revenue-retention</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jaizendra-netizen/net-revenue-retention-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 OneGTMLab</Copyright>
+  </PropertyGroup>
+  <ItemGroup><None Include="..\..\README.md" Pack="true" PackagePath="\" /></ItemGroup>
+</Project>
