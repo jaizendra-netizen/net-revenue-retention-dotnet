@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.NetRevenueRetention",
+  "description": ".NET library and command line tool: net revenue retention, gross revenue retention and logo retention from customer MRR at the start and end of a period, with expansion, contraction and churn split ou",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
